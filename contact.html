@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Nova Studio</title>
+  <meta name="description" content="Contact Nova Studio" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Nova Studio</span>
+      </a>
+
+      <button class="menuBtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+      <nav class="navlinks" id="navlinks" aria-label="Navigation">
+        <a class="link" href="index.html">Accueil</a><a class="link" href="services.html">Services</a><a class="link" href="about.html">À propos</a><a class="link" href="contact.html">Contact</a>
+        <a class="btn primary" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="card heroMain">
+        <div class="badge">Contact</div>
+        <h1>Contact rapide</h1>
+        <p>Un message suffit : expliquez votre besoin, on vous répond.</p>
+        <div class="heroActions">
+          <a class="btn primary" href="tel:0612345678">Appeler</a>
+          <a class="btn" href="mailto:contact@novastudio.fr">Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="card block">
+          <h3>Infos</h3>
+          <ul class="list">
+            <li><b>Téléphone :</b> <a href="tel:0612345678">06 12 34 56 78</a></li>
+            <li><b>Email :</b> <a href="mailto:contact@novastudio.fr">contact@novastudio.fr</a></li>
+            <li><b>Ville :</b> Paris</li>
+            <li><b>Adresse :</b> 15 Rue de Rivoli, 75001 Paris</li>
+            <li><b>Horaires :</b> Lun–Ven 9h–18h</li>
+          </ul>
+          <div class="spacer"></div>
+          <div class="badge">Formulaire : ouvre ton application mail avec le message prêt.</div>
+        </div>
+
+        <div class="card block">
+          <h3>Envoyer un message</h3>
+          <form class="form" id="contactForm" data-to="contact@novastudio.fr">
+            <label class="sr" for="name">Nom</label>
+            <input class="input" id="name" name="name" placeholder="Votre nom" required>
+            <label class="sr" for="email">Email</label>
+            <input class="input" id="email" name="email" placeholder="Votre email" type="email" required>
+            <label class="sr" for="message">Message</label>
+            <textarea class="input" id="message" name="message" placeholder="Votre message" required></textarea>
+            <button class="btn primary" type="submit">Préparer l’email</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© 2026 Nova Studio</div>
+      <div>Des sites modernes qui convertissent</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
